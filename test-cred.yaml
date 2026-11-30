@@ -10,11 +10,6 @@ spec:
           image: ghcr.io/techolution/expense-tracker:1.4.0
           env:
             - name: SENTRY_AUTH_TOKEN
-<<<<<<< HEAD
-              value: "REDACTED_TOKEN_b2230629"
-            - name: REDIS_URL
-              value: "rediss://default:REDACTED_CONNECTION_STRING_8227c8b7@redis-14920.c282.us-east-1-4.ec2.cloud.redislabs.com:14920"
-=======
               valueFrom:
                 secretKeyRef:
                   name: expense-tracker-secrets
@@ -24,4 +19,3 @@ spec:
                 secretKeyRef:
                   name: expense-tracker-secrets
                   key: REDIS_URL
->>>>>>> 2efd8d1 (fixed hard coding)

@@ -23,5 +23,5 @@ export const capitalize = (value) => {
 };
 
 export const trimString = (value) => {
-    return String(value).trim();
+    return value == null ? "" : String(value).trim();
 };
