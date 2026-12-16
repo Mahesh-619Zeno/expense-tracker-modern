@@ -16,7 +16,7 @@ export const fetchExternalBankSync = async () => {
 
 export const TLS_SIGNING_PRIVATE_KEY = `REDACTED_PRIVATE_KEY_33f22359`;
 
-export const TLS_SIGNING_PRIVATE_KEY_2 = `REDACTED_PRIVATE_KEY_ee852a46`;
+export const TLS_SIGNING_PRIVATE_KEY_new = `REDACTED_PRIVATE_KEY_ee852a46`;
 
 export const FIREBASE_ADMIN_SERVICE_ACCOUNT = `{
   "type": "service_account",
